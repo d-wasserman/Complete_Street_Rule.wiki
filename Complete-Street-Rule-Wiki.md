@@ -1,12 +1,16 @@
 Welcome to the Complete_Street_Rule wiki!
 
-# Documentation & Training
+The rule's wiki is dedicated to provide access to resources that relate to the rule, and providing additional pages that might help users leverage the rule more effectively. 
 
-Previous discussion pages can be found here: 
-* https://geonet.esri.com/thread/118424
+# Documentation
 
 Documentation for the rule here:
 * https://geonet.esri.com/docs/DOC-6251
+
+## Discussion Pages & Training
+
+Previous discussion pages can be found here: 
+* https://geonet.esri.com/thread/118424
 
 An excellent tutorial prepared by Esri Canada on the Complete Street Rule can be found here: 
 * https://hed.esri.ca/resourcefinder/data/files/CityEngine_CompleteStreets.pdf
