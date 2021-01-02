@@ -23,7 +23,8 @@ Shared-Row Specification
 # Video Examples
 
 A collection of videos & training relating to the Complete Street Rule are bulleted below:
-* TwinMotion Scenario Review - 2020 https://www.youtube.com/watch?v=6t4TYrB0TZ4
+* TwinMotion Scenario Review - 2020 https://www.youtube.com/watch?v=GQz2QQReaPc
+* TwinMotion Scenario Review - 2019 https://www.youtube.com/watch?v=6t4TYrB0TZ4
 * Complete Street Rule Scenarios - https://www.youtube.com/watch?v=HgIz31oUG6A
 * Complete Street Rule Release Video - https://www.youtube.com/watch?v=Qpfyj7U9W_w
 
