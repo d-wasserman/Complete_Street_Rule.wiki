@@ -27,4 +27,7 @@ A collection of videos & training relating to the Complete Street Rule are bulle
 * TwinMotion Scenario Review - 2019 https://www.youtube.com/watch?v=6t4TYrB0TZ4
 * Complete Street Rule Scenarios - https://www.youtube.com/watch?v=HgIz31oUG6A
 * Complete Street Rule Release Video - https://www.youtube.com/watch?v=Qpfyj7U9W_w
+# Related Projects
+Some examples of projects building on the rule that are not forks include those listed below. 
 
+* Swiss Complete Street Rule - 2024 https://github.com/ElisaSzalay/Adapted-Complete-Street-Rule-to-a-Swiss-Standard/tree/main
